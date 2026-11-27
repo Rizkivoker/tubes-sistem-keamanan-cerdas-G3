@@ -1,21 +1,8 @@
-# ML-Based Intrusion Detection pada UNSW-NB15 — Kelompok G3
-
-Tugas Besar mata kuliah **Sistem Keamanan Cerdas (CII4K3)**, Telkom University.
-
 Kelompok G3 membandingkan **Decision Tree (baseline)** dan **LightGBM** untuk mendeteksi serangan jaringan pada dataset UNSW-NB15, lalu menguji keduanya terhadap serangan yang tidak pernah dilihat saat training (**held-out: Backdoor**, simulasi zero-day).
 
 - **Task A:** klasifikasi biner, benign vs attack (kolom `label`)
 - **Task B:** klasifikasi multiclass, Normal + kategori serangan (kolom `attack_cat`)
 
-## Anggota
-
-| Peran | Nama |
-|---|---|
-| Data Lead | _[nama]_ |
-| Pipeline Lead | M Naufal Ramadhan |
-| Modelling Lead 1 (Decision Tree) | _[nama]_ |
-| Modelling Lead 2 (LightGBM) | _[nama]_ |
-| Evaluation & Report Lead | _[nama]_ |
 
 ## Isi repository
 
@@ -63,7 +50,3 @@ Jika menggunakan dataset ini, sitasi paper berikut:
 
 - N. Moustafa and J. Slay, "UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)," *Military Communications and Information Systems Conference (MilCIS)*, IEEE, 2015.
 - N. Moustafa and J. Slay, "The evaluation of Network Anomaly Detection Systems: Statistical analysis of the UNSW-NB15 data set and the comparison with the KDD99 data set," *Information Security Journal: A Global Perspective*, 2016.
-
-## Penggunaan AI
-
-Sesuai ketentuan tugas, kami menyatakan penggunaan AI assistant (Claude) untuk: _[sesuaikan, misalnya: membantu memeriksa hasil cleaning data, menyusun kode pipeline preprocessing, dan menjelaskan konsep data leakage]_. Seluruh kode telah diperiksa, dijalankan, dan dipahami oleh anggota kelompok.
